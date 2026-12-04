@@ -779,3 +779,19 @@ body {
 #customer_intro.hide {
     opacity: 0;
 }
+
+/* 소파 카공녀 윤곽선 반짝임 */
+
+#customer_study_female_seated.clickable {
+    cursor: pointer;
+    pointer-events: auto;
+    animation: baristaOutline 1.5s ease-in-out infinite;
+}
+
+/* 커플 손님 윤곽선 반짝임 */
+
+#customer_couple.clickable {
+    cursor: pointer;
+    pointer-events: auto;
+    animation: baristaOutline 1.5s ease-in-out infinite;
+}
